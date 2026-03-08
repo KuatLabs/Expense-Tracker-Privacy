@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Expense Tracker Privacy Policy</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --bg-top: #ddf7fa;
+        --bg-bottom: #f7fbfb;
+        --panel: rgba(255, 255, 255, 0.88);
+        --border: rgba(15, 118, 110, 0.16);
+        --text: #113131;
+        --muted: #537171;
+        --accent: #0f766e;
+        --accent-soft: #dff5f2;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family:
+          "SF Pro Text",
+          "Segoe UI",
+          "Inter",
+          sans-serif;
+        color: var(--text);
+        background:
+          radial-gradient(circle at top left, rgba(53, 197, 216, 0.4), transparent 34%),
+          radial-gradient(circle at bottom right, rgba(15, 118, 110, 0.18), transparent 28%),
+          linear-gradient(180deg, var(--bg-top), var(--bg-bottom));
+      }
+
+      .page {
+        width: min(920px, calc(100% - 32px));
+        margin: 32px auto;
+      }
+
+      .hero,
+      .section {
+        background: var(--panel);
+        backdrop-filter: blur(10px);
+        border: 1px solid var(--border);
+        border-radius: 28px;
+        box-shadow: 0 18px 44px rgba(16, 42, 42, 0.08);
+      }
+
+      .hero {
+        padding: 30px;
+        margin-bottom: 18px;
+      }
+
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 9px 14px;
+        border-radius: 999px;
+        background: var(--accent-soft);
+        color: var(--accent);
+        font-weight: 700;
+        font-size: 14px;
+      }
+
+      h1 {
+        margin: 18px 0 10px;
+        font-size: clamp(32px, 5vw, 46px);
+        line-height: 1.03;
+      }
+
+      .subtitle {
+        margin: 0;
+        max-width: 680px;
+        color: var(--muted);
+        font-size: 17px;
+        line-height: 1.6;
+      }
+
+      .meta {
+        margin-top: 18px;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+        gap: 12px;
+      }
+
+      .meta-card {
+        padding: 16px 18px;
+        border-radius: 20px;
+        background: rgba(15, 118, 110, 0.06);
+      }
+
+      .meta-label {
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--muted);
+      }
+
+      .meta-value {
+        margin-top: 6px;
+        font-size: 16px;
+        font-weight: 700;
+      }
+
+      .section {
+        padding: 24px 26px;
+        margin-bottom: 14px;
+      }
+
+      h2 {
+        margin: 0 0 14px;
+        font-size: 22px;
+      }
+
+      h3 {
+        margin: 18px 0 10px;
+        font-size: 17px;
+      }
+
+      p,
+      li {
+        color: var(--text);
+        font-size: 15px;
+        line-height: 1.72;
+      }
+
+      p {
+        margin: 0 0 12px;
+      }
+
+      ul {
+        margin: 8px 0 0;
+        padding-left: 18px;
+      }
+
+      .note {
+        margin-top: 10px;
+        padding: 14px 16px;
+        border-radius: 16px;
+        background: rgba(53, 197, 216, 0.1);
+        color: var(--text);
+      }
+
+      footer {
+        margin-top: 24px;
+        padding: 8px 4px 18px;
+        color: var(--muted);
+        font-size: 13px;
+        text-align: center;
+      }
+
+      code {
+        padding: 2px 6px;
+        border-radius: 8px;
+        background: rgba(15, 118, 110, 0.08);
+        color: var(--accent);
+        font-family: "SF Mono", "Cascadia Code", monospace;
+        font-size: 0.92em;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <section class="hero">
+        <div class="badge">Expense Tracker • Privacy Policy</div>
+        <h1>Privacy Policy</h1>
+        <p class="subtitle">
+          This Privacy Policy explains how Expense Tracker by Kuat Coding Lab
+          handles information when you use the app. The app is designed to keep
+          your financial data on your device by default, with optional Google
+          sign-in and cloud backup.
+        </p>
+        <div class="meta">
+          <div class="meta-card">
+            <div class="meta-label">Effective date</div>
+            <div class="meta-value">2026-03-08</div>
+          </div>
+          <div class="meta-card">
+            <div class="meta-label">Developer</div>
+            <div class="meta-value">Kuat Coding Lab</div>
+          </div>
+          <div class="meta-card">
+            <div class="meta-label">Contact</div>
+            <div class="meta-value">Use the email listed on Google Play</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Summary</h2>
+        <ul>
+          <li>Your financial records are stored on your device by default.</li>
+          <li>Google sign-in is optional.</li>
+          <li>Cloud backup is optional and only runs after you connect Google sign-in.</li>
+          <li>The app fetches exchange rates from a remote HTTPS exchange-rate service.</li>
+          <li>The app does not include ad SDKs and does not sell your data.</li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <h2>Information We Process</h2>
+
+        <h3>1. Information stored locally on your device</h3>
+        <p>
+          When you use the app without cloud backup, the app stores data locally
+          on your device, including:
+        </p>
+        <ul>
+          <li>transactions</li>
+          <li>categories</li>
+          <li>recurring plans</li>
+          <li>planner settings</li>
+          <li>theme, language, and currency preferences</li>
+          <li>cached exchange rates</li>
+        </ul>
+        <p>This local data is stored using on-device app storage.</p>
+
+        <h3>2. Google sign-in information</h3>
+        <p>If you choose to sign in with Google, the app may receive:</p>
+        <ul>
+          <li>your Google account email address</li>
+          <li>your Google/Firebase user ID</li>
+          <li>your display name</li>
+          <li>your profile photo URL</li>
+        </ul>
+        <p>
+          This information is used to authenticate you and associate your cloud
+          backup with your account.
+        </p>
+
+        <h3>3. Cloud backup data</h3>
+        <p>
+          If you enable Google sign-in and cloud backup, the app may upload a
+          backup payload that can include:
+        </p>
+        <ul>
+          <li>transactions</li>
+          <li>categories</li>
+          <li>recurring plans</li>
+          <li>planner settings and related backup content</li>
+        </ul>
+        <p>
+          The current Android app uses Firebase Authentication and Cloud
+          Firestore for this optional backup flow.
+        </p>
+
+        <h3>4. Exchange-rate requests</h3>
+        <p>
+          The app may request currency exchange rates from a remote HTTPS
+          exchange-rate service provider.
+        </p>
+        <p>
+          Like most web requests, this may involve standard network metadata
+          handled by hosting and network infrastructure.
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>How We Use Information</h2>
+        <ul>
+          <li>show and manage your transactions, categories, and plans</li>
+          <li>sign you in with Google when you choose to do so</li>
+          <li>back up and restore your data when cloud backup is enabled</li>
+          <li>retrieve exchange rates for currency conversion features</li>
+          <li>keep the app functioning and synchronized across your own devices when you use backup</li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <h2>Data Sharing</h2>
+        <p>We do not sell your personal information.</p>
+        <p>
+          We may transfer data only as needed to operate the app features you
+          choose to use:
+        </p>
+        <ul>
+          <li>Google / Firebase for authentication and optional cloud backup</li>
+          <li>the exchange-rate service provider to retrieve currency data</li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <h2>Data Retention</h2>
+        <ul>
+          <li>
+            Local app data remains on your device until you remove it, clear app
+            data, or uninstall the app.
+          </li>
+          <li>
+            Optional cloud backup data may remain associated with your signed-in
+            account until it is overwritten or deleted through developer support handling.
+          </li>
+        </ul>
+        <div class="note">
+          To request deletion of optional cloud backup data, contact the
+          developer email listed on the app's Google Play store listing and
+          include the Google account email used with the app.
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Security</h2>
+        <p>
+          The app uses HTTPS for current remote network communication. No method
+          of transmission or storage is perfectly secure, but reasonable steps
+          are used to reduce risk.
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>Children's Privacy</h2>
+        <p>This app is not directed to children under 13.</p>
+      </section>
+
+      <section class="section">
+        <h2>Changes to This Policy</h2>
+        <p>
+          This Privacy Policy may be updated from time to time. When that
+          happens, the effective date at the top of this page will be updated.
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>Contact</h2>
+        <p>
+          For privacy questions or deletion requests, use the developer contact
+          email listed on the app's Google Play store listing.
+        </p>
+      </section>
+
+      <footer>
+        Expense Tracker • Kuat Coding Lab
+      </footer>
+    </main>
+  </body>
+  </html>
